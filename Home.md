@@ -1,8 +1,8 @@
 # Langley Python Training Agenda
 
 __Day 1: Fundamentals of Python__
-* 08:45-09:00 [General Remarks](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/00_GeneralRemarks/00_GeneralRemarks.ipynb) (Brent)
-* 09:00-09:45 [Introduction to Python and Git Primer](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/01_IntroPython/01_IntroPython.ipynb) (Brent)
+* 08:45-09:10 [General Remarks and Setup](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/00_GeneralRemarks/00_GeneralRemarks.ipynb) (Brent)
+* 09:10-09:45 [Introduction to Python and Git Primer](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/01_IntroPython/01_IntroPython.ipynb) (Brent)
 * 09:45:10:00 **Break**
 * 10:00-11:00 [Conditional Statements and Loops](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/02_ConditionalsLoops/Conditional%20Statements%20and%20Loops.ipynb) (Carlos)
 * 11:00-12:00 [Basic Data Structures](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/03_DataStructures/Basic%20data%20structures.ipynb) (Carlos)
