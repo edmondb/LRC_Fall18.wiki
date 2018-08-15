@@ -16,9 +16,9 @@ __Day 1: Fundamentals of Python__
 __Day 2: Data Manipulations__
 * 08:45-10:00 [File I/O and Exception Handling](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/00_File_IO_Exceptions/File_IO_Exceptions.ipynb) (Carlos)
 * 10:00-10:15 **Break**
-* 10:15-11:15 [Introduction to NumPy](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/01_Numpy/IntroNumPy.ipynb) (Jules)
-* 11:15-12:15 [Introduction to Matplotlib](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/02_Matplotlib/IntroMatplotlib.ipynb) (Jules)
+* 10:15-11:15 [Introduction to NumPy](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/01_Numpy/IntroNumPy.ipynb) (Brent)
+* 11:15-12:15 [Introduction to Matplotlib](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/02_Matplotlib/IntroMatplotlib.ipynb) (Carlos)
 * 12:15-13:15 **Lunch Break**
-* 13:15-14:30 [Introduction to SciPy](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/03_SciPy/IntroductionSciPy.ipynb) (Jules)
+* 13:15-14:30 [Introduction to SciPy](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/03_SciPy/IntroductionSciPy.ipynb) (Brent)
 * 14:30-14:45 **Break**
 * 14:45-16:00 [Introduction to Pandas](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/04_Pandas/Intro_Pandas.ipynb) (Carlos)
