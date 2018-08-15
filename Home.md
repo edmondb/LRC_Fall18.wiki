@@ -10,8 +10,8 @@ __Day 1: Fundamentals of Python__
 * 13:00-14:00 [Functions](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/04_Functions/Functions.ipynb) (Brent)
 * 14:00-15:00 [Comprehensions and basic functional programming](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/05_Comprehensions_FP/Comprehensions%20and%20basic%20functional%20programming.ipynb) (Carlos)
 * 15:00-15:15 **Break**
-* 15:15-16:00 [Modules](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/06_Modules/Modules.ipynb) (Brent)
-* 16:00-17:00 [Introduction to Object Oriented Programming](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/07_OOP/IntroOOP.ipynb) (Brent)
+* 15:15-15:45 [Modules](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/06_Modules/Modules.ipynb) (Brent)
+* 15:45-16:15 [Introduction to Object Oriented Programming](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_1/07_OOP/IntroOOP.ipynb) (Brent)
 
 __Day 2: Data Manipulations__
 * 08:45-10:00 [File I/O and Exception Handling](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/00_File_IO_Exceptions/File_IO_Exceptions.ipynb) (Carlos)
