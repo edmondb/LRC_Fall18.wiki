@@ -16,9 +16,9 @@ __Day 1: Fundamentals of Python__
 __Day 2: Data Manipulations__
 * 08:45-10:00 [Comprehensions and basic functional programming](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/00_Comprehensions_FP/Comprehensions%20and%20basic%20functional%20programming.ipynb) (Carlos)
 * 10:00-10:15 **Break**
-* 10:15-11:15 [Introduction to NumPy](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/01_Numpy/IntroNumPy.ipynb) (Brent)
+* 10:15-11:15 [Introduction to NumPy](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/01_Numpy/numpy.ipynb) (Brent)
 * 11:15-12:15 [Introduction to Matplotlib](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/02_Matplotlib/IntroMatplotlib.ipynb) (Carlos)
 * 12:15-13:15 **Lunch Break**
-* 13:15-14:30 [Introduction to SciPy](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/03_SciPy/IntroductionSciPy.ipynb) (Brent)
+* 13:15-14:30 [Introduction to SciPy, HDF, and Xarray](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/03_SciPy/SciPy_HDF_Xarray.ipynb) (Brent)
 * 14:30-14:45 **Break**
 * 14:45-16:00 [Introduction to Pandas](https://github.com/edmondb/LRC_Fall18/blob/master/Lectures/Day_2/04_Pandas/Intro_Pandas.ipynb) (Carlos)
